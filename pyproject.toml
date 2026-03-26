@@ -20,7 +20,7 @@ dependencies = [
     "numba>=0.58",
     "pydantic==2.11.4",
     "pymatgen>=2025.10.7",
-    "requests==2.32.5",
+    "requests==2.33.0",
     "scipy==1.16.3",
     "sklearn-quantile==0.1.1",
     "torch==2.8.0",
