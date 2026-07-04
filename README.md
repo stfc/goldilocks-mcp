@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/stfc-goldilocks-mcp-badge.png)](https://mseep.ai/app/stfc-goldilocks-mcp)
+
 # Goldilocks MCP server
 
 Provides k-point generation tools for Quantum ESPRESSO with SSSP1.3 PBEsol efficiency version of pseudo-potentials 
